@@ -1,0 +1,15 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[Japanese]SZ[19]HA[5]KM[0.50]TM[900]OT[5x30 byo-yomi]
+PW[GH201]PB[mijinko]WR[9d]BR[4d]DT[2026-02-05]PC[The KGS Go Server at http://www.gokgs.com/]AB[dd][pd][jj][dp][pp]C[GH201 [9d\]: Hi! I'm a KataGo bot especially tuned for playing handicap games against humans. My engine is running on KataGo 1.16.4 with the latest 28 block net trained on handicap games. Check my bio for more details. If I get disconnected please wait for a bit as I will return shortly. Have fun!
+]RE[W+Resign]
+;W[cn]WL[897.111]
+;B[cg]BL[898.355]
+;W[nc]WL[895.154]
+;B[qf]BL[895.437]
+;W[fq]WL[894.531]
+;B[dn]BL[890.211]
+;W[dm]WL[893.95]
+;B[en]BL[889.703]
+;W[co]WL[893.353]
+;B[cp]BL[889.116]
+;W[nq]WL[891.219])
