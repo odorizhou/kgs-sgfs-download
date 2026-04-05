@@ -1,0 +1,23 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[Japanese]SZ[19]KM[6.50]
+PW[JBXKataBot]PB[nkb]WR[9d]DT[2024-11-04]PC[The KGS Go Server at http://www.gokgs.com/]C[JBXKataBot [9d\]: GTP Engine for JBXKataBot (white): KataGo version EchoBot.ai
+nkb [?\]: hello
+]RE[W+Resign]
+;B[dd]
+;W[pq]
+;B[pc]
+;W[dq]
+;B[co]
+;W[cm]
+;B[ck]
+;W[dn]
+;B[do]
+;W[eo]
+;B[ep]
+;W[dp]
+;B[fp]
+;W[fo]
+;B[cq]
+;W[cp]
+;B[bp]
+;W[bo])

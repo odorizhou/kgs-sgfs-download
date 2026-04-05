@@ -1,0 +1,22 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[Japanese]SZ[19]HA[9]KM[0.50]TM[60]OT[3x10 byo-yomi]
+PW[JBXKata005]PB[GH201]WR[9d]BR[1k]DT[2025-08-24]PC[The KGS Go Server at http://www.gokgs.com/]AB[dd][jd][pd][dj][jj][pj][dp][jp][pp]C[GH201 [1k?\]: GTP Engine for GH201 (black): KataGo version 1.16.2+b28c512nbt-s9225M+b18c384nbt-humanv0
+JBXKata005 [9d\]: GTP Engine for JBXKata005 (white): KataGo version EchoBot.ai
+]RE[W+Time]
+;W[cn]WL[59.676]
+;B[co]BL[56.374]
+;W[dn]WL[59.541]
+;B[fp]BL[44.759]
+;W[gn]WL[59.401]
+;B[dl]BL[30.534]
+;W[ch]WL[58.909]
+;B[cf]BL[23.749]
+;W[eh]WL[58.77]
+;B[fj]BL[11.984]
+;W[fd]WL[58.552]
+;B[ef]BL[0.7]
+;W[gi]WL[58.411]
+;B[gg]BL[10]OB[2]
+;W[gj]WL[58.275]
+;B[gk]BL[10]OB[1]
+;W[hk]WL[58.136])

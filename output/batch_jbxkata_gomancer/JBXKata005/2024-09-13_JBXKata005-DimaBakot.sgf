@@ -1,0 +1,251 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[Japanese]SZ[19]HA[6]KM[0.50]TM[900]OT[5x30 byo-yomi]
+PW[JBXKata005]PB[DimaBakot]WR[9d]BR[3d]DT[2024-09-13]PC[The KGS Go Server at http://www.gokgs.com/]AB[dd][pd][dj][pj][dp][pp]C[JBXKata005 [9d\]: GTP Engine for JBXKata005 (white): KataGo version EchoBot.ai
+]RE[B+Resign]
+;W[fq]WL[899.666]C[DimaBakot [3d?\]: го дружить
+DimaBakot [3d?\]: может если я заполню тебя инфой ты сломаешься?
+DimaBakot [3d?\]: рпонпеа
+DimaBakot [3d?\]: еп
+DimaBakot [3d?\]: еп
+DimaBakot [3d?\]: па
+DimaBakot [3d?\]: еи
+DimaBakot [3d?\]: п
+DimaBakot [3d?\]: пиепи
+DimaBakot [3d?\]:  р
+DimaBakot [3d?\]: р
+DimaBakot [3d?\]: ипи е
+DimaBakot [3d?\]: ни
+DimaBakot [3d?\]: пе
+DimaBakot [3d?\]: рп
+DimaBakot [3d?\]: ро
+DimaBakot [3d?\]: ьг
+DimaBakot [3d?\]: шьб
+DimaBakot [3d?\]: лшлте
+DimaBakot [3d?\]: рмк
+DimaBakot [3d?\]: суцы
+DimaBakot [3d?\]: у
+DimaBakot [3d?\]: кмп е
+DimaBakot [3d?\]: н
+DimaBakot [3d?\]: рит
+DimaBakot [3d?\]: ог
+DimaBakot [3d?\]: епи
+DimaBakot [3d?\]: пак
+DimaBakot [3d?\]: ка
+DimaBakot [3d?\]: кпа
+DimaBakot [3d?\]: ка
+DimaBakot [3d?\]: ка
+DimaBakot [3d?\]: а
+DimaBakot [3d?\]: ка
+DimaBakot [3d?\]: ка
+DimaBakot [3d?\]: а
+DimaBakot [3d?\]: а
+DimaBakot [3d?\]: ва
+DimaBakot [3d?\]: акка
+DimaBakot [3d?\]: ка
+DimaBakot [3d?\]: ка
+DimaBakot [3d?\]: ка
+DimaBakot [3d?\]: ка
+DimaBakot [3d?\]: ка
+DimaBakot [3d?\]: ака
+DimaBakot [3d?\]: а
+DimaBakot [3d?\]: вк
+DimaBakot [3d?\]: к
+DimaBakot [3d?\]: аеп
+DimaBakot [3d?\]: пе
+DimaBakot [3d?\]: нр
+DimaBakot [3d?\]: нрнр
+DimaBakot [3d?\]: нр
+DimaBakot [3d?\]: ого
+DimaBakot [3d?\]: льлд
+DimaBakot [3d?\]: ь
+DimaBakot [3d?\]: т
+DimaBakot [3d?\]: т
+DimaBakot [3d?\]: им
+DimaBakot [3d?\]: с
+DimaBakot [3d?\]: ч
+DimaBakot [3d?\]: я свкма к
+DimaBakot [3d?\]: уакм
+DimaBakot [3d?\]: ке
+DimaBakot [3d?\]: с
+DimaBakot [3d?\]: 56
+DimaBakot [3d?\]: 8525
+DimaBakot [3d?\]: 56
+DimaBakot [3d?\]: 68
+DimaBakot [3d?\]: 241
+DimaBakot [3d?\]: 14
+DimaBakot [3d?\]: 552
+DimaBakot [3d?\]: 444
+DimaBakot [3d?\]: 4
+DimaBakot [3d?\]: 8
+DimaBakot [3d?\]: 48
+DimaBakot [3d?\]: 8
+DimaBakot [3d?\]: 747548748
+DimaBakot [3d?\]: 4
+DimaBakot [3d?\]: 542
+DimaBakot [3d?\]: 54
+DimaBakot [3d?\]: 5
+DimaBakot [3d?\]: 545
+DimaBakot [3d?\]: 7542
+DimaBakot [3d?\]: 4
+DimaBakot [3d?\]: 484
+DimaBakot [3d?\]: 545
+DimaBakot [3d?\]: 4
+DimaBakot [3d?\]: 4
+DimaBakot [3d?\]: 4
+DimaBakot [3d?\]: 4
+DimaBakot [3d?\]: 411
+DimaBakot [3d?\]: 1
+DimaBakot [3d?\]: 4
+DimaBakot [3d?\]: 856365
+DimaBakot [3d?\]: @all
+DimaBakot [3d?\]: @kil
+]
+;B[fp]BL[780.039]
+;W[gp]WL[899.513]
+;B[fo]BL[774.257]
+;W[eq]WL[899.366]
+;B[dq]BL[772.31]
+;W[qn]WL[899.217]
+;B[qo]BL[759.317]
+;W[pn]WL[898.642]
+;B[nq]BL[753.606]
+;W[qg]WL[897.918]
+;B[qe]BL[742.914]
+;W[op]WL[896.81]
+;B[oq]BL[738.704]
+;W[qq]WL[896.668]
+;B[qp]BL[732.091]
+;W[cn]WL[896.52]
+;B[co]BL[717.283]
+;W[cf]WL[895.852]
+;B[oo]BL[709.831]
+;W[mp]WL[895.706]
+;B[np]BL[704.248]
+;W[rj]WL[895.56]
+;B[dn]BL[686.858]
+;W[fc]WL[895.294]
+;B[fd]BL[676.792]
+;W[gd]WL[894.971]
+;B[fe]BL[671.234]
+;W[ec]WL[894.83]
+;B[dc]BL[666.331]
+;W[dm]WL[894.681]
+;B[cm]BL[660.696]
+;W[nc]WL[893.978]
+;B[iq]BL[645.655]
+;W[pb]WL[893.836]
+;B[qi]BL[630.801]
+;W[cl]WL[893.679]
+;B[bn]BL[623.486]
+;W[ri]WL[893.535]
+;B[qh]BL[617.121]
+;W[pg]WL[893.385]
+;B[rh]BL[608.782]
+;W[rg]WL[893.238]
+;B[nd]BL[600.052]
+;W[md]WL[893.102]
+;B[ne]BL[593.161]
+;W[ng]WL[892.961]
+;B[me]BL[586.895]
+;W[mc]WL[892.812]
+;B[lf]BL[578.405]
+;W[mh]WL[891.774]
+;B[ld]BL[570.263]
+;W[qc]WL[890.55]
+;B[lc]BL[560.447]
+;W[ke]WL[890.219]
+;B[oc]BL[551.456]
+;W[ob]WL[890.064]
+;B[lb]BL[545.455]
+;W[pc]WL[889.918]
+;B[od]BL[538.436]
+;W[ma]WL[889.765]
+;B[kf]BL[521.038]
+;W[je]WL[889.629]
+;B[le]BL[516.202]
+;W[kh]WL[889.467]
+;B[jg]BL[503.685]
+;W[jc]WL[887.986]
+;B[jh]BL[495.77]
+;W[nm]WL[885.858]
+;B[ql]BL[477.221]
+;W[qk]WL[884.701]
+;B[pk]BL[466.618]
+;W[rl]WL[884.55]
+;B[mk]BL[459.011]
+;W[ji]WL[883.875]
+;B[ll]BL[449.539]
+;W[ii]WL[882.782]
+;B[hg]BL[444.357]
+;W[mn]WL[882.633]
+;B[km]BL[425.642]
+;W[jp]WL[882.152]
+;B[ip]BL[418.755]
+;W[io]WL[880.166]
+;B[ho]BL[412.57]
+;W[in]WL[879.415]
+;B[il]BL[403.534]
+;W[kk]WL[878.337]
+;B[li]BL[394.659]
+;W[mi]WL[877.582]
+;B[lj]BL[389.36]
+;W[lh]WL[877.449]
+;B[ol]BL[377.619]
+;W[jq]WL[876.892]
+;B[ki]BL[350.953]
+;W[sh]WL[876.252]
+;B[jj]BL[339.58]
+;W[ed]WL[876.113]
+;B[ee]BL[333.81]
+;W[jf]WL[875.973]
+;B[kg]BL[326.335]
+;W[de]WL[875.83]
+;B[gc]BL[313.193]
+;W[db]WL[875.257]
+;B[gb]BL[306.618]
+;W[cc]WL[874.852]
+;B[hd]BL[296.61]
+;W[ik]WL[874.71]
+;B[jk]BL[285.118]
+;W[hp]WL[874.568]
+;B[go]BL[271.904]
+;W[ir]WL[872.748]
+;B[dg]BL[256.791]
+;W[jl]WL[872.268]
+;B[ij]BL[242.458]
+;W[hk]WL[871.9]
+;B[hj]BL[232.37]
+;W[gj]WL[871.745]
+;B[hl]BL[219.191]
+;W[gk]WL[871.595]
+;B[jm]BL[211.57]
+;W[di]WL[871.453]
+;B[df]BL[192.403]
+;W[cd]WL[870.659]
+;B[ei]BL[185.521]
+;W[eh]WL[870.472]
+;B[dh]BL[176.177]
+;W[ge]WL[870.329]
+;B[gf]BL[164.195]
+;W[ci]WL[870.186]
+;B[ej]BL[151.901]
+;W[cj]WL[870.044]
+;B[dk]BL[142.855]
+;W[bm]WL[869.897]
+;B[em]BL[134.772]
+;W[cg]WL[869.759]
+;B[ef]BL[111.634]
+;W[rn]WL[869.54]
+;B[ro]BL[100.715]
+;W[cn]WL[869.385]
+;B[qj]BL[77.38]
+;W[re]WL[869.239]
+;B[rk]BL[60.529]
+;W[en]WL[869.092]
+;B[cm]BL[52.029]
+;W[he]WL[868.952]
+;B[ie]BL[45.088]
+;W[cn]WL[868.805]
+;B[rd]BL[25.314]
+;W[qd]WL[868.66]
+;B[cm]BL[17.443])

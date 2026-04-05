@@ -1,0 +1,17 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[Japanese]SZ[19]HA[6]KM[0.50]TM[900]OT[5x30 byo-yomi]
+PW[GH204]PB[okinabe]WR[9d]BR[5k]DT[2026-03-23]PC[The KGS Go Server at http://www.gokgs.com/]AB[dd][pd][dj][pj][dp][pp]C[GH204 [9d\]: Hi!I'm a KataGo bot tuned for playing handicap games against humans. My engine runs KataGo v1.16.4 and the latest 18 block net trained on handicap games. If I get disconnected please wait a bit as I will return shortly. To allow others a turn, there is a limit of 3 games in a row (10 per day) per player. Have fun!
+]RE[W+Time]
+;W[cn]WL[898.551]
+;B[cq]BL[895.353]
+;W[cg]WL[896.778]
+;B[bj]BL[890.497]
+;W[fd]WL[894.904]
+;B[df]BL[883.849]
+;W[dg]WL[893.263]
+;B[ef]BL[882.823]
+;W[eg]WL[891.694]
+;B[cf]BL[879.654]
+;W[eo]WL[889.876]
+;B[fq]BL[863.502]
+;W[gp]WL[888.316])

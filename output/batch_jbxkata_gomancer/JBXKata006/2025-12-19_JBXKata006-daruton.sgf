@@ -1,0 +1,258 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[Japanese]SZ[19]HA[6]KM[0.50]TM[900]OT[5x30 byo-yomi]
+PW[JBXKata006]PB[daruton]WR[9d]BR[3k]DT[2025-12-19]PC[The KGS Go Server at http://www.gokgs.com/]AB[dd][pd][dj][pj][dp][pp]C[JBXKata006 [9d\]: GTP Engine for JBXKata006 (white): KataGo version EchoBot.ai
+]RE[W+Time]
+;W[fq]WL[897.109]
+;B[cn]BL[895.203]
+;W[qf]WL[894.338]
+;B[nc]BL[893.014]
+;W[ql]WL[891.653]
+;B[qn]BL[880.238]
+;W[nq]WL[886.631]
+;B[pl]BL[867.909]
+;W[fc]WL[881.928]
+;B[cf]BL[862.653]
+;W[lc]WL[874.765]
+;B[rd]BL[854.164]
+;W[pk]WL[867.469]
+;B[qk]BL[831.323]
+;W[ok]WL[861.955]
+;B[pm]BL[827.731]
+;W[qj]WL[856.251]
+;B[rk]BL[825.189]
+;W[pi]WL[856.11]
+;B[hd]BL[795.949]
+;W[oj]WL[852.312]
+;B[rl]BL[772.063]
+;W[fe]WL[845.659]
+;B[hf]BL[765.645]
+;W[fg]WL[841.449]
+;B[ef]BL[749.908]
+;W[ge]WL[837.228]
+;B[he]BL[746.458]
+;W[gg]WL[833.01]
+;B[kd]BL[739.295]
+;W[nb]WL[826.003]
+;B[mc]BL[719.264]
+;W[ld]WL[821.156]C[colombia2 [1d\]: うまく絡みおる
+]
+;B[kf]BL[692.448]
+;W[mb]WL[817.095]
+;B[ob]BL[678.75]
+;W[dh]WL[813.852]
+;B[ch]BL[663.408]
+;W[ih]WL[810.906]
+;B[kh]BL[646.077]
+;W[oc]WL[805.552]
+;B[od]BL[627.813]
+;W[pc]WL[801.262]
+;B[qc]BL[625.354]
+;W[pb]WL[801.115]C[colombia2 [1d\]: ああ
+]
+;B[qb]BL[619.291]
+;W[oa]WL[800.968]C[colombia2 [1d\]: じみに
+colombia2 [1d\]: めが
+]
+;B[me]BL[602.751]
+;W[le]WL[796.276]
+;B[mg]BL[584.021]
+;W[dg]WL[793.698]
+;B[cg]BL[578.112]
+;W[lf]WL[793.556]
+;B[lg]BL[569.284]
+;W[qe]WL[793.412]
+;B[qd]BL[559.541]
+;W[mf]WL[793.266]
+;B[sb]BL[547.664]
+;W[dm]WL[789.171]
+;B[cm]BL[527.034]
+;W[dk]WL[785.386]
+;B[ck]BL[511.631]
+;W[ej]WL[780.003]
+;B[cj]BL[471.941]
+;W[pq]WL[777.397]
+;B[gp]BL[452.306]
+;W[qp]WL[774.928]
+;B[op]BL[400.306]
+;W[oq]WL[770.451]
+;B[qo]BL[389.563]
+;W[rp]WL[765.848]
+;B[fp]BL[378.104]
+;W[er]WL[765.7]C[PigeonHole [2d\]: 上辺黒生きればワンちゃんあるか？
+]
+;B[cr]BL[353.686]
+;W[hq]WL[760.756]
+;B[hp]BL[348.636]
+;W[ip]WL[755.355]C[colombia2 [1d\]: いや
+]
+;B[io]BL[343.015]
+;W[cq]WL[755.206]C[colombia2 [1d\]: このペースだとだめだな
+PigeonHole [2d\]: ふむー
+colombia2 [1d\]: コピってスコアグラフみるとやっぱ
+colombia2 [1d\]: おいつきかたがえぐいな
+]
+;B[dq]BL[309.927]
+;W[dr]WL[755.06]
+;B[bq]BL[304.334]
+;W[iq]WL[754.906]C[colombia2 [1d\]: のまれてるきもするがさきうごけるほどじがあるわけでもないな
+]
+;B[pg]BL[245.26]C[colombia2 [1d\]: お
+]
+;W[of]WL[747.339]C[colombia2 [1d\]: いってもどらされるのが
+]
+;B[og]BL[228.574]C[colombia2 [1d\]: わすれそうではあるな
+]
+;W[jo]WL[743.951]C[PigeonHole [2d\]: これ生きたらかなり強いよな黒
+colombia2 [1d\]: かへんがふっくらしてきてしまったから
+colombia2 [1d\]: じゃまできねえええええええ
+]
+;B[pf]BL[166.548]
+;W[ng]WL[738.676]C[colombia2 [1d\]: あ
+]
+;B[nh]BL[151.778]
+;W[nf]WL[738.516]C[PigeonHole [2d\]: 黒地も左辺以外小さいしな
+]
+;B[oh]BL[132.847]
+;W[qg]WL[736.364]C[PigeonHole [2d\]: お、すごい
+]
+;B[pe]BL[113.12]
+;W[nm]WL[733.034]C[PigeonHole [2d\]: 生きたやん
+]
+;B[np]BL[93.134]
+;W[mp]WL[726.511]C[PigeonHole [2d\]: みんなやるなぁ
+colombia2 [1d\]: じみに
+colombia2 [1d\]: こっちも
+colombia2 [1d\]: めんどいか
+colombia2 [1d\]: ぜんぶきかされて
+colombia2 [1d\]: もようが
+]
+;B[nn]BL[33.187]
+;W[on]WL[721.005]C[colombia2 [1d\]: いやあああああああああああ
+]
+;B[nl]BL[30]OB[5]
+;W[mm]WL[715.996]C[PigeonHole [2d\]: 目形を作ったはずが逆に
+]
+;B[ol]BL[30]OB[5]
+;W[rj]WL[710.849]C[PigeonHole [2d\]: 狙ってんね
+]
+;B[ml]BL[30]OB[5]
+;W[qh]WL[709.588]
+;B[mo]BL[30]OB[4]
+;W[lp]WL[707.971]C[colombia2 [1d\]: 経験値溜まりそうな打ち方ではある
+]
+;B[ek]BL[30]OB[3]
+;W[fk]WL[701.705]
+;B[dl]BL[30]OB[3]
+;W[cc]WL[701.559]
+;B[cd]BL[30]OB[3]
+;W[dc]WL[695.097]
+;B[bd]BL[30]OB[3]C[PigeonHole [2d\]: ワンちゃんあるのか？
+]
+;W[po]WL[686.219]C[PigeonHole [2d\]: 厳しいか？
+PigeonHole [2d\]: お
+colombia2 [1d\]: ぐ
+]
+;B[lm]BL[30]OB[3]
+;W[no]WL[679.579]C[colombia2 [1d\]: おもしろい
+colombia2 [1d\]: つぐか
+]
+;B[sg]BL[30]OB[2]
+;W[sf]WL[675.104]
+;B[rf]BL[30]OB[2]
+;W[re]WL[673.219]
+;B[se]BL[30]OB[2]
+;W[sh]WL[671.55]
+;B[bb]BL[30]OB[2]
+;W[cp]WL[664.161]C[colombia2 [1d\]: うわ
+colombia2 [1d\]: いやらし
+]
+;B[co]BL[30]OB[2]
+;W[fj]WL[660.365]
+;B[fl]BL[30]OB[2]
+;W[gl]WL[655.999]
+;B[fm]BL[30]OB[2]
+;W[ll]WL[649.468]C[PigeonHole [2d\]: 狙ってんんか
+kokemonk [4k\]: どうしたんやダルトンが碁打ってる
+]
+;B[lk]BL[30]OB[2]
+;W[kl]WL[648.03]C[colombia2 [1d\]: したたとらられるとめがな
+]
+;B[mj]BL[30]OB[2]
+;W[cs]WL[639.369]
+;B[bp]BL[30]OB[2]C[colombia2 [1d\]: おれのわんぱんがダルトンに火をつけた
+]
+;W[in]WL[636.3]C[kokemonk [4k\]: しかもけっこう善戦してるやん
+]
+;B[kk]BL[30]OB[2]
+;W[jl]WL[630.022]
+;B[jk]BL[30]OB[2]
+;W[hb]WL[624.823]C[colombia2 [1d\]: やっぱり６子は素直に行けば勝てる範囲なんだ
+]
+;B[gc]BL[30]OB[2]
+;W[gb]WL[618.737]
+;B[hg]BL[30]OB[2]
+;W[hh]WL[611.957]C[colombia2 [1d\]: j8 でかそうだ
+]
+;B[jc]BL[30]OB[2]
+;W[il]WL[605.983]C[colombia2 [1d\]: あう
+kokemonk [4k\]: もう黒地は増えない
+kokemonk [4k\]: どこ削るかだ
+colombia2 [1d\]: しゃーあなああああああああ
+colombia2 [1d\]: い
+]
+;B[jg]BL[30]OB[1]
+;W[br]WL[599.38]C[colombia2 [1d\]: これはもうホタルの光だな
+]
+;B[bc]BL[30]OB[1]C[PigeonHole [2d\]: まーナイストライといえる
+]
+;W[jb]WL[590.982]
+;B[kb]BL[30]OB[1]
+;W[ke]WL[587.94]
+;B[je]BL[30]OB[1]
+;W[ic]WL[587.358]
+;B[ja]BL[30]OB[1]
+;W[ib]WL[587.202]
+;B[kc]BL[30]OB[1]
+;W[nd]WL[587.054]
+;B[ne]BL[30]OB[1]
+;W[oe]WL[582.319]C[PigeonHole [2d\]: ワロス
+]
+;B[ec]BL[30]OB[1]
+;W[eb]WL[582.165]
+;B[ed]BL[30]OB[1]
+;W[fd]WL[582.017]
+;B[db]BL[30]OB[1]
+;W[rg]WL[578.753]C[colombia2 [1d\]: まれにある
+]
+;B[ro]BL[30]OB[1]
+;W[so]WL[570.396]
+;B[sn]BL[30]OB[1]
+;W[sp]WL[567.055]
+;B[ji]BL[30]OB[1]
+;W[ea]WL[560.797]
+;B[da]BL[30]OB[1]
+;W[gn]WL[553.365]
+;B[fn]BL[30]OB[1]
+;W[ij]WL[548.949]
+;B[ik]BL[30]OB[1]
+;W[hk]WL[542.752]
+;B[ii]BL[30]OB[1]
+;W[hi]WL[536.533]
+;B[jj]BL[30]OB[1]C[colombia2 [1d\]: やはり終局から逆算して６子効果があったかのあれにするのがだいじだな
+]
+;W[ig]WL[529.47]
+;B[if]BL[30]OB[1]
+;W[id]WL[525.726]
+;B[jd]BL[30]OB[1]
+;W[eq]WL[522.17]
+;B[di]BL[30]OB[1]
+;W[ei]WL[518.098]
+;B[eg]BL[30]OB[1]
+;W[eh]WL[509.045]C[colombia2 [1d\]: やはり可変がふっくらしすぎてしもた
+]
+;B[gm]BL[30]OB[1]
+;W[hm]WL[502.83]
+;B[ho]BL[30]OB[1]
+;W[hn]WL[496.835]C[daruton [3k\]: うぐううああ
+colombia2 [1d\]: ぴいいいいいいいいいいいいいいいいいいいい
+])

@@ -8,10 +8,11 @@ venv/
 dist/
 build/
 
-# Downloads / local output
-output/
+# Local download staging (not versioned)
 downloads/
-*.sgf
+
+# Jupyter
+.ipynb_checkpoints/
 
 # IDE / OS
 .idea/

@@ -1,0 +1,16 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[Japanese]SZ[19]KM[6.50]TM[900]OT[5x30 byo-yomi]
+PW[JBXKata005]PB[SkyChen]WR[9d]DT[2024-11-24]PC[The KGS Go Server at http://www.gokgs.com/]C[JBXKata005 [9d\]: GTP Engine for JBXKata005 (white): KataGo version EchoBot.ai
+]RE[W+Resign]
+;B[pd]BL[899.023]
+;W[cp]WL[899.85]
+;B[dc]BL[896.973]
+;W[pq]WL[899.714]
+;B[df]BL[895.681]
+;W[dd]WL[899.197]
+;B[cd]BL[853.57]
+;W[cc]WL[899.064]
+;B[ce]BL[851.811]
+;W[qf]WL[898.932]
+;B[qe]BL[848.932]
+;W[pf]WL[898.376])
