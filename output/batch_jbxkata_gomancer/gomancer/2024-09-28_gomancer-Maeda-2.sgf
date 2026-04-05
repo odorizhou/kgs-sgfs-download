@@ -1,0 +1,15 @@
+(;GM[1]FF[4]CA[UTF-8]AP[CGoban:3]ST[2]
+RU[Japanese]SZ[19]HA[6]KM[0.50]TM[0]OT[1x180 byo-yomi]
+PW[gomancer]PB[Maeda]WR[9d]BR[3d]DT[2024-09-28]PC[The KGS Go Server at http://www.gokgs.com/]AB[dd][pd][dj][pj][dp][pp]C[gomancer [9d\]: GTP Engine for gomancer (white): KataGo (custom build) version 1.14.2.1
+]RE[W+Resign]
+;W[fq]WL[180]OW[1]
+;B[cn]BL[180]OB[1]
+;W[nq]WL[180]OW[1]
+;B[qn]BL[180]OB[1]
+;W[gd]WL[180]OW[1]
+;B[fe]BL[180]OB[1]
+;W[ge]WL[180]OW[1]
+;B[gf]BL[180]OB[1]
+;W[fd]WL[180]OW[1]
+;B[ed]BL[180]OB[1]
+;W[ff]WL[180]OW[1])
