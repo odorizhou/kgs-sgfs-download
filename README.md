@@ -62,6 +62,23 @@ Usernames are merged into the output file (one per line, `#` comments allowed). 
 4. **Filtering:** Games must fall within the user’s date range; optional ranked-only filter.
 5. **Download:** `httpx` with retries, delay between archive fetches and between SGF downloads, resume by skipping existing files.
 
+## Rank survey (archive only, no SGF download)
+
+Histogram of **ranks shown on KGS** for each user in a batch YAML: walks `gameArchives.jsp` from newest month backward until it finds games, then reads the **White** / **Black** cells (same table as the downloader). Does **not** fetch `files.gokgs.com` SGFs.
+
+```bash
+kgs-archive-rank-survey batch_top100_non9d_aug2024_today.yaml
+python -m kgs_download.rank_survey myconfig.yaml --limit 20
+# Large harvest batches: cap archive depth and tighten delay (still polite to KGS)
+python -m kgs_download.rank_survey batch_harvest_ranked_20240801_20260411.yaml \
+  --delay 0.25 --max-months 8 -q --progress-every 200 \
+  --markdown harvest_rank_report.md
+```
+
+`--markdown out.md` writes the histogram plus a full **user → rank** table (and an **unresolved** table with reasons).
+
+Uses `delay_seconds`, `user_agent`, and retries from the YAML (override delay with `--delay`). Keep request volume reasonable for KGS.
+
 ## Repository
 
 Local git is initialized in this directory; the remote is GitHub (see `git remote -v` after setup).

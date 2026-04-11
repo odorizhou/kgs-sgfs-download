@@ -16,6 +16,10 @@ logs/
 # Cursor
 .cursor/
 
+# Generated rank-survey output (re-run kgs-archive-rank-survey to reproduce)
+harvest_rank_survey*.log
+harvest_rank_survey_report.md
+
 # Jupyter
 .ipynb_checkpoints/
 

@@ -21,6 +21,7 @@ dependencies = [
 kgs-download = "kgs_download.cli:main"
 kgs-harvest-users = "kgs_download.user_harvest:main"
 kgs-users-to-yaml = "kgs_download.build_batch_yaml:main"
+kgs-archive-rank-survey = "kgs_download.rank_survey:main"
 
 [tool.setuptools.packages.find]
 where = ["."]

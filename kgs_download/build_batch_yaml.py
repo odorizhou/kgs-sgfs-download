@@ -10,6 +10,8 @@ from typing import Any
 
 import yaml
 
+from kgs_download.bot_filter import filter_out_bots, load_extra_blocklist
+
 
 def _parse_date(s: str) -> date:
     s = s.strip()
@@ -109,6 +111,23 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--download-concurrency", type=int, default=1)
     p.add_argument("--request-timeout", type=float, default=60.0)
     p.add_argument("--max-retries", type=int, default=3)
+    p.add_argument(
+        "--exclude-bots",
+        action="store_true",
+        help="Skip usernames that look like KGS bots (see kgs_download.bot_filter)",
+    )
+    p.add_argument(
+        "--extra-bot-blocklist",
+        type=Path,
+        default=None,
+        help="Optional text file: one extra username per line to skip (with --exclude-bots)",
+    )
+    p.add_argument(
+        "--write-filtered-users",
+        type=Path,
+        default=None,
+        help="With --exclude-bots: write kept usernames (one per line) to this file",
+    )
     args = p.parse_args(argv)
 
     if not args.users_file.is_file():
@@ -125,6 +144,23 @@ def main(argv: list[str] | None = None) -> int:
     if not names:
         print("No usernames in file", file=sys.stderr)
         return 1
+
+    extra_bots = load_extra_blocklist(args.extra_bot_blocklist)
+    if args.exclude_bots:
+        humans, bots = filter_out_bots(names, extra_blocklist=extra_bots)
+        print(
+            f"exclude-bots: skipped {len(bots)} (bots), keeping {len(humans)} users",
+            file=sys.stderr,
+        )
+        names = humans
+        if not names:
+            print("No usernames left after bot filter", file=sys.stderr)
+            return 1
+        if args.write_filtered_users:
+            args.write_filtered_users.parent.mkdir(parents=True, exist_ok=True)
+            args.write_filtered_users.write_text(
+                "\n".join(names) + "\n", encoding="utf-8"
+            )
 
     ranked_only = not args.include_free
     doc = build_document(
