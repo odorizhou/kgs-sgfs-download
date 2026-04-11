@@ -1,0 +1,35 @@
+# gh201–203, handydandy, bennavis, betaone — 2026-01-01 through today
+output_dir: /workspace/kgs-sgfs-download/output/batch_gh2026_jan
+delay_seconds: 0.25
+download_concurrency: 20
+users:
+  - name: gh201
+    start: 2026-01-01
+    end: 2026-04-05
+    old_accounts: false
+    ranked_only: false
+  - name: gh202
+    start: 2026-01-01
+    end: 2026-04-05
+    old_accounts: false
+    ranked_only: false
+  - name: gh203
+    start: 2026-01-01
+    end: 2026-04-05
+    old_accounts: false
+    ranked_only: false
+  - name: handydandy
+    start: 2026-01-01
+    end: 2026-04-05
+    old_accounts: false
+    ranked_only: false
+  - name: bennavis
+    start: 2026-01-01
+    end: 2026-04-05
+    old_accounts: false
+    ranked_only: false
+  - name: betaone
+    start: 2026-01-01
+    end: 2026-04-05
+    old_accounts: false
+    ranked_only: false

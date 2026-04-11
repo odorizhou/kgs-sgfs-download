@@ -1,0 +1,399 @@
+output_dir: /workspace/kgs-sgfs-download/output/batch_top100_non9d_aug2024_today
+delay_seconds: 0.25
+download_concurrency: 20
+users:
+  - name: chau
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: schoolboy
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: one
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Crazywind
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: fearless74
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: CUCUI777
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: HikaruBot
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Tetris
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: LeelaGtp
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: miao
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Frog225
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: gomj
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: BabyAllyn
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: wh1rled
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: KingSlayer
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Destroyerb
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: zchen
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: ben0
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: sai1732
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: moezo5
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: dejawu
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: tamm
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: haku123
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: OohAah
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Fredda
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: hirom
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Amazato
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: FuwaYtube
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: cheater
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: whuang
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: loct
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Rahmat
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Whitebunny
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: rockhard
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: seefood
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: shinobi90
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: sdg
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Miserrhino
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: oldsan
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: praeludium
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: kaiqilol
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: stakeout
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Dom
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Fusion
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: smartfish
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: aguilar1
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Kurosawa
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Ninja
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Kaminoitte
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: breezemoon
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: wade
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: tcffmkr
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: albatros
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Danielle
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: ForYou
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: albatross2
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: vegetarian
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Savva02
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: hayaX
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Cassis0
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: wildcat
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Brandon
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Nagafen
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: fastgun
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: hobbits
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: shadonra
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: carefree
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Goprince
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: marukome
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Iodine127
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: HighFive
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Wheregaopo
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: bartimeus
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: gaopo
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: st019
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: timeline59
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: Cryman
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: chaselin09
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false
+  - name: positive2
+    start: 2024-08-01
+    end: 2026-04-09
+    old_accounts: false
+    ranked_only: false

@@ -1,0 +1,10 @@
+output_dir: /workspace/kgs-sgfs-download/output
+# Bot has very high volume; 0.12s spaces archive page fetches; parallel SGFs speed bulk download.
+delay_seconds: 0.12
+download_concurrency: 8
+users:
+  - name: JBXKataBot
+    start: 2024-08-01
+    end: 2026-04-04
+    old_accounts: false
+    ranked_only: false

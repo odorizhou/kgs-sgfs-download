@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kgs-sgfs-download"
+version = "0.1.0"
+description = "Bulk-download SGF files from KGS game archives"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "httpx>=0.27",
+  "beautifulsoup4>=4.12",
+  "pyyaml>=6",
+  "python-dateutil>=2.9",
+  "requests>=2.31",
+  "python-dotenv>=1.0",
+]
+
+[project.scripts]
+kgs-download = "kgs_download.cli:main"
+kgs-harvest-users = "kgs_download.user_harvest:main"
+kgs-users-to-yaml = "kgs_download.build_batch_yaml:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+namespaces = false

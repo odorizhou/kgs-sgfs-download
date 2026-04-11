@@ -10,6 +10,11 @@ build/
 
 # Local download staging (not versioned)
 downloads/
+output/
+logs/
+
+# Cursor
+.cursor/
 
 # Jupyter
 .ipynb_checkpoints/

@@ -1,0 +1,9 @@
+output_dir: /workspace/kgs-sgfs-download/output/test_gh204_mar16_apr4_2026
+delay_seconds: 0.25
+download_concurrency: 20
+users:
+  - name: gh204
+    start: 2026-03-16
+    end: 2026-04-04
+    old_accounts: false
+    ranked_only: false

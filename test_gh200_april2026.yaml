@@ -1,0 +1,9 @@
+output_dir: /workspace/kgs-sgfs-download/output/test_gh200_april2026
+delay_seconds: 0.25
+download_concurrency: 10
+users:
+  - name: gh200
+    start: 2026-04-01
+    end: 2026-04-30
+    old_accounts: false
+    ranked_only: false

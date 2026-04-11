@@ -1,0 +1,23 @@
+# Output root; each user gets a subdirectory under this path.
+output_dir: output
+
+# Pause after each archive page fetch. With download_concurrency > 1, also applies
+# between sequential SGF downloads (when concurrency is 1).
+delay_seconds: 1.0
+
+# Parallel SGF downloads per month (after parsing that month's page). Use 1 for
+# strictly sequential behavior; try 4–8 for faster runs while staying polite to KGS.
+download_concurrency: 1
+
+request_timeout: 60.0
+max_retries: 3
+
+# Optional override:
+# user_agent: "Mozilla/5.0 ..."
+
+users:
+  - name: examplePlayer
+    start: 2024-01-01
+    end: 2024-03-31
+    old_accounts: false
+    ranked_only: true
