@@ -1,0 +1,14 @@
+output_dir: /workspace/kgs-sgfs-download/output/test_count
+users:
+  - name: Alex1
+    start: 2024-08-01
+    end: 2024-12-31
+    old_accounts: false
+    ranked_only: false
+  - name: Bobo111
+    start: 2024-08-01
+    end: 2024-12-31
+    old_accounts: false
+    ranked_only: false
+delay_seconds: 0.1
+download_concurrency: 1
