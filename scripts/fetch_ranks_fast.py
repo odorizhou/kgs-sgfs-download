@@ -2,10 +2,13 @@ import httpx
 import time
 import re
 import csv
+from pathlib import Path
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-with open('results.md', 'r') as f:
+DATA = Path(__file__).resolve().parent.parent / "data"
+
+with open(DATA / 'results.md', 'r') as f:
     lines = f.readlines()
 
 usernames = set()
@@ -60,13 +63,13 @@ for i in range(0, len(usernames), batch_size):
 
     time.sleep(30)
 
-with open('kgs_rank_distribution_2024.csv', 'w', newline='') as f:
+with open(DATA / 'kgs_rank_distribution_2024.csv', 'w', newline='') as f:
     writer = csv.DictWriter(f, fieldnames=['username', 'rank'])
     writer.writeheader()
     for r in results:
         writer.writerow(r)
 
-print(f"\nSaved {len(results)} entries to kgs_rank_distribution_2024.csv")
+print(f"\nSaved {len(results)} entries to {DATA / 'kgs_rank_distribution_2024.csv'}")
 
 rank_counts = Counter(r['rank'] for r in results)
 print("\nRank distribution:")

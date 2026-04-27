@@ -2,9 +2,12 @@ import httpx
 import time
 import re
 import csv
+from pathlib import Path
 from collections import Counter
 
-with open('results.md', 'r') as f:
+DATA = Path(__file__).resolve().parent.parent / "data"
+
+with open(DATA / 'results.md', 'r') as f:
     lines = f.readlines()
 
 usernames = set()
@@ -52,13 +55,13 @@ with httpx.Client(timeout=10.0) as client:
         if (i + 1) % 500 == 0:
             print(f"Processed {i + 1}/{len(usernames)}")
 
-with open('kgs_rank_distribution_2024.csv', 'w', newline='') as f:
+with open(DATA / 'kgs_rank_distribution_2024.csv', 'w', newline='') as f:
     writer = csv.DictWriter(f, fieldnames=['username', 'rank'])
     writer.writeheader()
     for r in results:
         writer.writerow(r)
 
-print(f"\nSaved {len(results)} entries to kgs_rank_distribution_2024.csv")
+print(f"\nSaved {len(results)} entries to {DATA / 'kgs_rank_distribution_2024.csv'}")
 print("Sample:")
 for r in results[:10]:
     print(f"  {r['username']:20} -> {r['rank']}")
