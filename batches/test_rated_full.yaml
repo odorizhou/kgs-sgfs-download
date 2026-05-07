@@ -1,0 +1,71 @@
+output_dir: output
+delay_seconds: 0.5
+download_concurrency: 1
+request_timeout: 60.0
+max_retries: 3
+users:
+- name: '- name: bihu'
+  start: '2024-08-01'
+  end: '2026-04-29'
+  old_accounts: false
+  ranked_only: true
+- name: '- name: usnea'
+  start: '2024-08-01'
+  end: '2026-04-29'
+  old_accounts: false
+  ranked_only: true
+- name: '- name: WeiqiMa'
+  start: '2024-08-01'
+  end: '2026-04-29'
+  old_accounts: false
+  ranked_only: true
+- name: 'delay_seconds: 1.0'
+  start: '2024-08-01'
+  end: '2026-04-29'
+  old_accounts: false
+  ranked_only: true
+- name: 'download_concurrency: 1'
+  start: '2024-08-01'
+  end: '2026-04-29'
+  old_accounts: false
+  ranked_only: true
+- name: 'end: ''2024-12-31'''
+  start: '2024-08-01'
+  end: '2026-04-29'
+  old_accounts: false
+  ranked_only: true
+- name: 'max_retries: 3'
+  start: '2024-08-01'
+  end: '2026-04-29'
+  old_accounts: false
+  ranked_only: true
+- name: 'old_accounts: false'
+  start: '2024-08-01'
+  end: '2026-04-29'
+  old_accounts: false
+  ranked_only: true
+- name: 'output_dir: output'
+  start: '2024-08-01'
+  end: '2026-04-29'
+  old_accounts: false
+  ranked_only: true
+- name: 'ranked_only: true'
+  start: '2024-08-01'
+  end: '2026-04-29'
+  old_accounts: false
+  ranked_only: true
+- name: 'request_timeout: 60.0'
+  start: '2024-08-01'
+  end: '2026-04-29'
+  old_accounts: false
+  ranked_only: true
+- name: 'start: ''2024-08-01'''
+  start: '2024-08-01'
+  end: '2026-04-29'
+  old_accounts: false
+  ranked_only: true
+- name: 'users:'
+  start: '2024-08-01'
+  end: '2026-04-29'
+  old_accounts: false
+  ranked_only: true

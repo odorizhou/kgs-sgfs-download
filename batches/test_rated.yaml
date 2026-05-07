@@ -1,0 +1,21 @@
+output_dir: output
+delay_seconds: 1.0
+download_concurrency: 1
+request_timeout: 60.0
+max_retries: 3
+users:
+- name: bihu
+  start: '2024-08-01'
+  end: '2024-12-31'
+  old_accounts: false
+  ranked_only: true
+- name: usnea
+  start: '2024-08-01'
+  end: '2024-12-31'
+  old_accounts: false
+  ranked_only: true
+- name: WeiqiMa
+  start: '2024-08-01'
+  end: '2024-12-31'
+  old_accounts: false
+  ranked_only: true

@@ -1,0 +1,11 @@
+output_dir: output
+delay_seconds: 0.5
+download_concurrency: 1
+request_timeout: 30.0
+max_retries: 2
+users:
+- name: bihu
+  start: '2024-08-01'
+  end: '2024-12-31'
+  old_accounts: false
+  ranked_only: true
